@@ -1,0 +1,8 @@
+{
+  "uuid": "app-link-router@nusbru.github.io",
+  "name": "App Link Router",
+  "description": "Opens http/https links in a different browser depending on the application the link was clicked in.",
+  "shell-version": ["51"],
+  "settings-schema": "org.gnome.shell.extensions.app-link-router",
+  "url": "https://github.com/nusbru/default-browser-switcher"
+}
