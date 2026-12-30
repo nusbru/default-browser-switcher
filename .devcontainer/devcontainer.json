@@ -1,0 +1,11 @@
+{
+  "name": "App Link Router (GNOME Shell 51)",
+  "build": {"dockerfile": "Dockerfile", "options": ["--network=host"]},
+  "remoteUser": "ubuntu",
+  "runArgs": ["--init", "--shm-size=1g"],
+  "forwardPorts": [6080],
+  "portsAttributes": {
+    "6080": {"label": "GNOME Shell (noVNC)", "onAutoForward": "notify"}
+  },
+  "postCreateCommand": "make test-all"
+}
